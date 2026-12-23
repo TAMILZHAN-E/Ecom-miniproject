@@ -55,3 +55,9 @@
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+.shop-buttons{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 4px;
+}

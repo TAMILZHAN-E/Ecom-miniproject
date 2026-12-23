@@ -38,9 +38,9 @@ const Header = () => {
           <span>
             <FiHeart />
           </span>
-          <span>
+          <Link to="/cart" style={{ color: "white", textDecoration: "none" }}>
             <FiShoppingCart />
-          </span>
+          </Link>
           <Link to="/login" style={{ color: "white", textDecoration: "none" }}>
             <FiUser />
           </Link>

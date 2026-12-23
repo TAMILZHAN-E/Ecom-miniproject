@@ -7,6 +7,8 @@ import { Routes, Route } from "react-router-dom";
 import Footer from "./Footer";
 import ProductDetails from "./ProductDetails";
 import Login from "./Login";
+import Cart from './Cart'
+import OrderSuccess from './OrderSuccess'
 function App() {
   return (
     <>
@@ -18,6 +20,8 @@ function App() {
         <Route path="/addproduct" element={<Addproduct />} />
         <Route path="/product/:id" element={<ProductDetails />} />
         <Route path='/login' element={<Login/>}/>
+        <Route path="/cart" element={<Cart />} />
+        <Route path="/ordersuccess" element={<OrderSuccess />} />
       </Routes>
       <Footer />
     </>
