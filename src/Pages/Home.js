@@ -73,7 +73,7 @@ const Home = () => {
      <div className="category-container">
       <h1>Shop by Category</h1>
       <div className="category-grid">
-        {categories.map((item, index) => (
+        {viewcat.map((item, index) => (
            <div className="category-card" key={index}
              onClick={() => navigate(`/shop/${encodeURIComponent(item.name)}`)}
            style={{cursor:'pointer'}}>

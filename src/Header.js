@@ -23,6 +23,7 @@ const Header = () => {
           <img
             height="76px"
             src="https://cdn.cartpe.in/images/store_logo_sm/69906fd20664a.jpeg"
+            alt="name"
           />
         </div>
         <div>
