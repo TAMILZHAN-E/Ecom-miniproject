@@ -12,6 +12,7 @@ const Header = () => {
   return (
     <>
       <div className="scroll-container">
+        {/* eslint-disable-next-line jsx-a11y/no-distracting-elements */}
         <marquee>
           Free shipping. Easy Exchange Available. 200/- Advance Required For
           Confirmation
