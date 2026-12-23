@@ -8,7 +8,7 @@ import Footer from "./Footer";
 import ProductDetails from "./ProductDetails";
 import Login from "./Login";
 import Cart from './Cart'
-import OrderSuccess from './OrderSuccess'
+import OrderSuccess from './OrderSuccessfull'
 function App() {
   return (
     <>
