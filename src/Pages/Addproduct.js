@@ -22,7 +22,7 @@ const Addproduct = () => {
         console.log(Product)
     }
     const handlesubmit=()=>{
-        axios.post('http://localhost:5000/addproduct',Product)
+        axios.post('https://ecom-miniproject-backend.onrender.com/addproduct',Product)
         .catch(err=>console.log(err))
     }
   return (

@@ -12,7 +12,7 @@ const Shop = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/addproducts")
+      .get("https://ecom-miniproject-backend.onrender.com/addproducts")
       .then((res) => setproducts(res.data))
       .catch((err) => console.log(err));
   }, []);

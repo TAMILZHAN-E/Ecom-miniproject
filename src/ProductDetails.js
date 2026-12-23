@@ -9,7 +9,7 @@ function ProductDetails() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/addproducts")
+      .get("https://ecom-miniproject-backend.onrender.com/addproducts")
       .then((res) => {
         const selectedProduct = res.data.find((item) => item._id === id);
 
